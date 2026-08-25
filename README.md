@@ -16,8 +16,10 @@ Hello! I'll be documenting the process of creating a PPG here, as well as writin
   1 x 1K Ohm resistor
   9 x Male to male jumper cables (I needed 13)
   4 x Male to female jumper cables
-  Adaptor to plug into laptop
+  Adapter to plug into laptop
 
-I also used a ToyBox 3D printer and SolidWorks to print a holster for the LED and photoreceptor, as well as 2 rubber bands to hold it together, and air dry clay to firmly mount the two parts together.
+I used a ToyBox 3D printer and SolidWorks to print a holster for the LED and photoreceptor, as well as 2 rubber bands to hold it together, and air dry clay to firmly mount the two parts together.
 
+I had to change the 1K Ohm resistor to another 10K Ohm resistor because the 11x gain was maxing out my analog port. The data coming out of stage one is still quite noisy so I'm considering increasing capacitance before the signal is sent to stage 2.
 
+The noise was not getting filtered out well at all so I added a series of 10 - 220µF capacitors, and I need to do better amplification of the output signal.
